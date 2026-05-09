@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>自然農から観光教育健康を考える会</title>
+
+<style>
+body{
+  background:#f5f1e8;
+  font-family:sans-serif;
+  text-align:center;
+  padding:40px;
+  color:#234;
+}
+
+h1{
+  color:#2f5d2f;
+  font-size:40px;
+}
+
+p{
+  font-size:22px;
+  line-height:1.8;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>
+自然農から観光教育健康を考える会
+</h1>
+
+<p>
+蝶・スズメ・ツバメが飛び回る<br>
+当たり前の景色が観光資源になる
+</p>
+
+<p>
+自然の中で生命の営みを学ぶ
+</p>
+
+<p>
+自然のリズムで起きる 食べる 働く
+</p>
+
+</body>
+</html>
